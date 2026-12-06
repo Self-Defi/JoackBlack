@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>B.O.B.</title>
+<link rel="stylesheet" href="/static/style.css">
+<script src="/static/app.js" defer></script>
+</head>
+<body>
+<header><img id="wordmark" src="/static/bob-wordmark.webp" alt="B.O.B. — Building on a Budget"><strong id="brand" hidden></strong></header>
+<main>
+  <h1 id="title"></h1><p id="subtitle"></p>
+  <div id="public-bar"></div>
+  <section id="access"><h2>Operator access</h2>
+    <form id="access-form"><label>Operator key<input id="key" type="password" autocomplete="off" required></label><button>Unlock</button></form>
+  </section>
+  <p id="notice" role="status"></p>
+  <section id="dashboard" hidden><h2>Dashboard</h2>
+    <form id="filter"><label>Search or scan item code<input name="q"></label><label>Status filter<input name="status"></label><button>Apply filters</button></form>
+    <div id="results"></div>
+  </section>
+  <div id="actions"></div>
+</main>
+<footer id="credit">Powered by Self-Defi</footer>
+</body>
+</html>

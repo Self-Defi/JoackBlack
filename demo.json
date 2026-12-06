@@ -1,0 +1,11 @@
+{
+  "profile": {
+    "business": "Demo Service Desk",
+    "instructions": "Thanks for calling.",
+    "hours": "Monday through Friday, 9 AM to 5 PM",
+    "services": "Estimates and service appointments",
+    "area": "Demo County",
+    "escalation": "Leave your name and callback number for a person to follow up."
+  },
+  "intake": []
+}
